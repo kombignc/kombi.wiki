@@ -1,0 +1,1 @@
+Hasköy kombi servisi olarak her marka doğalgaz kazanı branşlarında periyodik genel bakım ve petek temizliği için aynı gün servis alın. Hasköy kombi kart tamiri için ulaşın.
